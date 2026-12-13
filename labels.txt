@@ -1,0 +1,8 @@
+0 Hi
+1 Thank you
+2 I love you
+3 Call me
+4 Toilet
+5 One
+6 Two
+7 Three
